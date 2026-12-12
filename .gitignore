@@ -1,0 +1,7 @@
+.env
+.env.*
+!.env.example
+agent_config.yaml
+*.key
+__pycache__/
+node_modules/
