@@ -79,7 +79,9 @@ Full design, handoff protocol, and failure handling: **[FACTORY.md](FACTORY.md)*
 | Team registered, factory designed | ✅ Done |
 | Mandates written and machine-checked | ✅ 0 findings |
 | Agent seats created | ✅ Planner · Builder · Checker · Integrator |
-| Practice run | 🔄 In progress |
+| Model route verified | ✅ Small open-weight model via Groq, tested end to end |
+| Runtime bridge verified | ✅ OpenCode + BAND Desktop dry-run passed |
+| Practice run | 🔄 In progress — seats collaborating on a dummy job |
 | Submitted run | ⏳ Starts at kickoff, 14 Dec 2026 |
 | Service, room export, evidence | ⏳ Lands here during build week |
 
